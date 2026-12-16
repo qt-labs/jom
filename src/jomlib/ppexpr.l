@@ -35,10 +35,11 @@
 #define YY_SKIP_YYWRAP
 #define fileno _fileno
 
-static int isatty (int)
+static int jom_isatty (int)
 {
     return 0;
 }
+#define isatty jom_isatty
 
 static int yywrap()
 {
